@@ -4,7 +4,9 @@
 
     <!-- It forwards all communications to the partner contractor. -->
     <!-- Il transmet toutes les communications à l'entrepreneur partenaire. -->
-    <p><%= is_english ? 'This is a referral site.' : "Ceci est un site de référencement." %></p>
+    <!-- <p><%= is_english ? 'This is a referral site.' : "Ceci est un site de référencement." %></p> -->
+
+<p><%- is_english ? 'This is a referral site. <a href="/drawer1/legal-notice/en">More info</a> · <a href="/drawer1/privacy-policy/en">Privacy Policy</a>' : 'Ceci est un site de référencement. <a href="/tiroir1/mention-legale">Plus d\'infos</a> · <a href="/tiroir1/politique-de-confidentialite">Politique de Confidentialité</a>' %></p>
 
     <button onclick="document.getElementById('cookie-modal').style.display='none'">OK</button>
   </div>
