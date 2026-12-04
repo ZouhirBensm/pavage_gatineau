@@ -197,72 +197,7 @@
 
   </body>
 
-<!-- Cookie Consent Modal -->
-<div id="cookie-modal" class="cookie-modal">
-  <div class="cookie-modal-content">
 
-    <% if (is_english) { %>
-      <p>
-        This is a referral site. It forwards all communications to the actual contractor.
-      </p>
-    <% } else { %>
-      <p>
-        Ceci est un site de référencement. Il transmet toutes les communications à l'entrepreneur réel.
-      </p>
-    <% } %>
-
-    <button onclick="document.getElementById('cookie-modal').style.display='none'">OK</button>
-  </div>
-</div>
-
-<style>
-  .cookie-modal {
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    background: rgba(0, 0, 0, 0.85);
-    color: #fff;
-    z-index: 9999;
-    padding: 15px 20px;
-    box-sizing: border-box;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-  }
-
-  .cookie-modal-content {
-    max-width: 800px;
-    width: 100%;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 15px;
-    font-family: sans-serif;
-    font-size: 14px;
-  }
-
-  .cookie-modal-content p {
-    margin: 0;
-    flex: 1 1 300px;
-  }
-
-  .cookie-modal-content button {
-    background: #fff;
-    color: #000;
-    border: none;
-    padding: 8px 20px;
-    cursor: pointer;
-    font-weight: bold;
-    border-radius: 4px;
-    flex: 0 0 auto;
-  }
-
-  .cookie-modal-content button:hover {
-    background: #ddd;
-  }
-</style>
+  <%- include('modal-disclaimer/modal-disclaimer.ejs') %>
 
 </html>
